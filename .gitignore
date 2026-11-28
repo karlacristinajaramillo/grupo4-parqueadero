@@ -1,0 +1,21 @@
+# Presentaciones y documentos entregables (excluidos del repositorio)
+*.pptx
+*.ppt
+*.docx
+*.doc
+graficas_slides/
+generar_presentacion.py
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
